@@ -9,3 +9,5 @@ Richa
 
 This file demonstrates GitHub collaboration
 using branches and pull requests.
+
+B: Suggested home-page events list: name, date, venue.
