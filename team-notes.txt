@@ -12,4 +12,4 @@ using branches and pull requests.
 
 B: Suggested home-page events list: name, date, venue.
 
-narayani - Event detail page should show date and venue together.
+narayani - Event detail page should show date and venue together...
