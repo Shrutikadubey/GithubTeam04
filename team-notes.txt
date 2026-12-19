@@ -1,0 +1,11 @@
+GitHub Team Collaboration
+
+Team Members:
+Shrutika dubey
+Leena 
+Niyati
+Narayani
+Richa
+
+This file demonstrates GitHub collaboration
+using branches and pull requests.
