@@ -13,3 +13,4 @@ using branches and pull requests.
 B: Suggested home-page events list: name, date, venue.
 
 narayani - Event detail page should show date and venue together...
+Niyati -  a new content added by the niyati soni.
